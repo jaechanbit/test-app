@@ -1,0 +1,11 @@
+.git
+.gitignore
+.agents
+.codex
+.runtime
+node_modules
+npm-debug.log*
+.env
+.env.*
+Dockerfile*
+README*
